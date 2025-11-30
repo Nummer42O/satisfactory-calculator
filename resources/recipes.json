@@ -1,0 +1,1654 @@
+{
+  "Adaptive Control Unit": {
+    "Adaptive Control Unit": {
+      "output": 1.0,
+      "input": {
+        "Automated Wiring": 5.0,
+        "Circuit Board": 5.0,
+        "Heavy Modular Frame": 1.0,
+        "Computer": 2.0
+      }
+    }
+  },
+  "AI Expansion Server": {
+    "AI Expansion Server": {
+      "output": 4.0,
+      "input": {
+        "Magnetic Field Generator": 4.0,
+        "Neural-Quantum Processor": 4.0,
+        "Superposition Oscillator": 4.0,
+        "Excited Photonic Matter": 100.0
+      }
+    }
+  },
+  "Assembly Director System": {
+    "Assembly Director System": {
+      "output": 0.75,
+      "input": {
+        "Adaptive Control Unit": 1.5,
+        "Supercomputer": 0.75
+      }
+    }
+  },
+  "Automated Wiring": {
+    "Automated Wiring": {
+      "output": 2.5,
+      "input": {
+        "Stator": 2.5,
+        "Cable": 50.0
+      }
+    },
+    "Automated Speed Wiring": {
+      "output": 7.5,
+      "input": {
+        "Stator": 3.75,
+        "Wire": 75.0,
+        "High-Speed Connector": 1.875
+      }
+    }
+  },
+  "Ballistic Warp Drive": {
+    "Ballistic Warp Drive": {
+      "output": 1.0,
+      "input": {
+        "Thermal Propulsion Rocket": 1.0,
+        "Singularity Cell": 5.0,
+        "Superposition Oscillator": 2.0,
+        "Dark Matter Crystal": 40.0
+      }
+    }
+  },
+  "Biochemical Sculptor": {
+    "Biochemical Sculptor": {
+      "output": 2.0,
+      "input": {
+        "Assembly Director System": 0.5,
+        "Ficsite Trigon": 40.0,
+        "Water": 10.0
+      }
+    }
+  },
+  "Magnetic Field Generator": {
+    "Magnetic Field Generator": {
+      "output": 1.0,
+      "input": {
+        "Versatile Framework": 2.5,
+        "Electromagnetic Control Rod": 1.0
+      }
+    }
+  },
+  "Modular Engine": {
+    "Modular Engine": {
+      "output": 1.0,
+      "input": {
+        "Motor": 2.0,
+        "Rubber": 15.0,
+        "Smart Plating": 2.0
+      }
+    }
+  },
+  "Nuclear Pasta": {
+    "Nuclear Pasta": {
+      "output": 0.5,
+      "input": {
+        "Copper Powder": 100.0,
+        "Pressure Conversion Cube": 0.5
+      }
+    }
+  },
+  "Smart Plating": {
+    "Smart Plating": {
+      "output": 2.0,
+      "input": {
+        "Reinforced Iron Plate": 2.0,
+        "Rotor": 2.0
+      }
+    },
+    "Plastic Smart Plating": {
+      "output": 5.0,
+      "input": {
+        "Reinforced Iron Plate": 2.5,
+        "Rotor": 2.5,
+        "Plastic": 7.5
+      }
+    }
+  },
+  "Thermal Propulsion Rocket": {
+    "Thermal Propulsion Rocket": {
+      "output": 1.0,
+      "input": {
+        "Modular Engine": 2.5,
+        "Turbo Motor": 1.0,
+        "Cooling System": 3.0,
+        "Fused Modular Frame": 1.0
+      }
+    }
+  },
+  "Versatile Framework": {
+    "Versatile Framework": {
+      "output": 5.0,
+      "input": {
+        "Modular Frame": 2.5,
+        "Steel Beam": 30.0
+      }
+    },
+    "Flexible Framework": {
+      "output": 7.5,
+      "input": {
+        "Modular Frame": 3.75,
+        "Steel Beam": 22.5,
+        "Rubber": 30.0
+      }
+    }
+  },
+  "AI Limiter": {
+    "AI Limiter": {
+      "output": 5.0,
+      "input": {
+        "Copper Sheet": 25.0,
+        "Quickwire": 100.0
+      }
+    },
+    "Plastic AI Limiter": {
+      "output": 8.0,
+      "input": {
+        "Quickwire": 120.0,
+        "Plastic": 28.0
+      }
+    }
+  },
+  "Alclad Aluminum Sheet": {
+    "Alclad Aluminum Sheet": {
+      "output": 30.0,
+      "input": {
+        "Aluminum Ingot": 30.0,
+        "Copper Ingot": 10.0
+      }
+    }
+  },
+  "Aluminum Casing": {
+    "Aluminum Casing": {
+      "output": 60.0,
+      "input": {
+        "Aluminum Ingot": 90.0
+      }
+    },
+    "Alclad Casing": {
+      "output": 112.5,
+      "input": {
+        "Aluminum Ingot": 150.0,
+        "Copper Ingot": 75.0
+      }
+    }
+  },
+  "Aluminum Ingot": {
+    "Aluminum Ingot": {
+      "output": 60.0,
+      "input": {
+        "Aluminum Scrap": 90.0,
+        "Silica": 75.0
+      }
+    },
+    "Pure Aluminum Ingot": {
+      "output": 30.0,
+      "input": {
+        "Aluminum Scrap": 60.0
+      }
+    }
+  },
+  "Aluminum Scrap": {
+    "Aluminum Scrap": {
+      "output": 360.0,
+      "input": {
+        "Alumina Solution": 240.0,
+        "Coal": 120.0
+      }
+    },
+    "Electrode Aluminum Scrap": {
+      "output": 300.0,
+      "input": {
+        "Alumina Solution": 180.0,
+        "Petroleum Coke": 60.0
+      }
+    },
+    "Instant Scrap": {
+      "output": 300.0,
+      "input": {
+        "Bauxite": 150.0,
+        "Coal": 100.0,
+        "Sulfuric Acid": 50.0,
+        "Water": 60.0
+      }
+    }
+  },
+  "Battery": {
+    "Battery": {
+      "output": 20.0,
+      "input": {
+        "Sulfuric Acid": 50.0,
+        "Alumina Solution": 40.0,
+        "Aluminum Casing": 20.0
+      }
+    },
+    "Classic Battery": {
+      "output": 30.0,
+      "input": {
+        "Sulfur": 45.0,
+        "Alclad Aluminum Sheet": 52.5,
+        "Plastic": 60.0,
+        "Wire": 90.0
+      }
+    }
+  },
+  "Black Powder": {
+    "Black Powder": {
+      "output": 30.0,
+      "input": {
+        "Coal": 15.0,
+        "Sulfur": 15.0
+      }
+    },
+    "Fine Black Powder": {
+      "output": 45.0,
+      "input": {
+        "Sulfur": 7.5,
+        "Compacted Coal": 15.0
+      }
+    }
+  },
+  "Cable": {
+    "Cable": {
+      "output": 30.0,
+      "input": {
+        "Wire": 60.0
+      }
+    },
+    "Coated Cable": {
+      "output": 67.5,
+      "input": {
+        "Wire": 37.5,
+        "Heavy Oil Residue": 15.0
+      }
+    },
+    "Insulated Cable": {
+      "output": 100.0,
+      "input": {
+        "Wire": 45.0,
+        "Rubber": 30.0
+      }
+    },
+    "Quickwire Cable": {
+      "output": 27.5,
+      "input": {
+        "Quickwire": 7.5,
+        "Rubber": 5.0
+      }
+    }
+  },
+  "Caterium Ingot": {
+    "Caterium Ingot": {
+      "output": 15.0,
+      "input": {
+        "Caterium Ore": 45.0
+      }
+    },
+    "Leached Caterium Ingot": {
+      "output": 36.0,
+      "input": {
+        "Caterium Ore": 54.0,
+        "Sulfuric Acid": 30.0
+      }
+    },
+    "Pure Caterium Ingot": {
+      "output": 12.0,
+      "input": {
+        "Caterium Ore": 24.0,
+        "Water": 24.0
+      }
+    },
+    "Tempered Caterium Ingot": {
+      "output": 22.5,
+      "input": {
+        "Caterium Ore": 45.0,
+        "Petroleum Coke": 15.0
+      }
+    }
+  },
+  "Circuit Board": {
+    "Circuit Board": {
+      "output": 7.5,
+      "input": {
+        "Copper Sheet": 15.0,
+        "Plastic": 30.0
+      }
+    },
+    "Caterium Circuit Board": {
+      "output": 8.75,
+      "input": {
+        "Plastic": 12.5,
+        "Quickwire": 37.5
+      }
+    },
+    "Electrode Circuit Board": {
+      "output": 5.0,
+      "input": {
+        "Rubber": 20.0,
+        "Petroleum Coke": 40.0
+      }
+    },
+    "Silicon Circuit Board": {
+      "output": 12.5,
+      "input": {
+        "Copper Sheet": 27.5,
+        "Silica": 27.5
+      }
+    }
+  },
+  "Computer": {
+    "Computer": {
+      "output": 2.5,
+      "input": {
+        "Circuit Board": 10.0,
+        "Cable": 20.0,
+        "Plastic": 40.0
+      }
+    },
+    "Caterium Computer": {
+      "output": 3.75,
+      "input": {
+        "Circuit Board": 15.0,
+        "Quickwire": 52.5,
+        "Rubber": 22.5
+      }
+    },
+    "Crystal Computer": {
+      "output": 3.33333,
+      "input": {
+        "Circuit Board": 5.0,
+        "Crystal Oscillator": 1.66667
+      }
+    }
+  },
+  "Concrete": {
+    "Concrete": {
+      "output": 15.0,
+      "input": {
+        "Limestone": 45.0
+      }
+    },
+    "Fine Concrete": {
+      "output": 50.0,
+      "input": {
+        "Silica": 15.0,
+        "Limestone": 60.0
+      }
+    },
+    "Rubber Concrete": {
+      "output": 90.0,
+      "input": {
+        "Limestone": 100.0,
+        "Rubber": 20.0
+      }
+    },
+    "Wet Concrete": {
+      "output": 80.0,
+      "input": {
+        "Limestone": 120.0,
+        "Water": 100.0
+      }
+    }
+  },
+  "Cooling System": {
+    "Cooling System": {
+      "output": 6.0,
+      "input": {
+        "Heat Sink": 12.0,
+        "Rubber": 12.0,
+        "Water": 30.0,
+        "Nitrogen Gas": 150.0
+      }
+    },
+    "Cooling Device": {
+      "output": 5.0,
+      "input": {
+        "Heat Sink": 10.0,
+        "Motor": 2.5,
+        "Nitrogen Gas": 60.0
+      }
+    }
+  },
+  "Copper Ingot": {
+    "Copper Ingot": {
+      "output": 30.0,
+      "input": {
+        "Copper Ore": 30.0
+      }
+    },
+    "Copper Alloy Ingot": {
+      "output": 100.0,
+      "input": {
+        "Copper Ore": 50.0,
+        "Iron Ore": 50.0
+      }
+    },
+    "Leached Copper Ingot": {
+      "output": 110.0,
+      "input": {
+        "Copper Ore": 45.0,
+        "Sulfuric Acid": 25.0
+      }
+    },
+    "Pure Copper Ingot": {
+      "output": 37.5,
+      "input": {
+        "Copper Ore": 15.0,
+        "Water": 10.0
+      }
+    },
+    "Tempered Copper Ingot": {
+      "output": 60.0,
+      "input": {
+        "Copper Ore": 25.0,
+        "Petroleum Coke": 40.0
+      }
+    }
+  },
+  "Copper Powder": {
+    "Copper Powder": {
+      "output": 50.0,
+      "input": {
+        "Copper Ingot": 300.0
+      }
+    }
+  },
+  "Copper Sheet": {
+    "Copper Sheet": {
+      "output": 10.0,
+      "input": {
+        "Copper Ingot": 20.0
+      }
+    },
+    "Steamed Copper Sheet": {
+      "output": 22.5,
+      "input": {
+        "Copper Ingot": 22.5,
+        "Water": 22.5
+      }
+    }
+  },
+  "Crystal Oscillator": {
+    "Crystal Oscillator": {
+      "output": 1.0,
+      "input": {
+        "Quartz Crystal": 18.0,
+        "Cable": 14.0,
+        "Reinforced Iron Plate": 2.5
+      }
+    },
+    "Insulated Crystal Oscillator": {
+      "output": 1.875,
+      "input": {
+        "Quartz Crystal": 18.75,
+        "Rubber": 13.125,
+        "AI Limiter": 1.875
+      }
+    }
+  },
+  "Electromagnetic Control Rod": {
+    "Electromagnetic Control Rod": {
+      "output": 4.0,
+      "input": {
+        "Stator": 6.0,
+        "AI Limiter": 4.0
+      }
+    },
+    "Electromagnetic Connection Rod": {
+      "output": 8.0,
+      "input": {
+        "Stator": 8.0,
+        "High-Speed Connector": 4.0
+      }
+    }
+  },
+  "Empty Canister": {
+    "Empty Canister": {
+      "output": 60.0,
+      "input": {
+        "Plastic": 30.0
+      }
+    },
+    "Unpackage Alumina Solution": {
+      "output": 120.0,
+      "input": {
+        "Packaged Alumina Solution": 120.0
+      }
+    },
+    "Unpackage Fuel": {
+      "output": 60.0,
+      "input": {
+        "Packaged Fuel": 60.0
+      }
+    },
+    "Unpackage Heavy Oil Residue": {
+      "output": 20.0,
+      "input": {
+        "Packaged Heavy Oil Residue": 20.0
+      }
+    },
+    "Unpackage Liquid Biofuel": {
+      "output": 60.0,
+      "input": {
+        "Packaged Liquid Biofuel": 60.0
+      }
+    },
+    "Unpackage Oil": {
+      "output": 60.0,
+      "input": {
+        "Packaged Oil": 60.0
+      }
+    },
+    "Unpackage Sulfuric Acid": {
+      "output": 60.0,
+      "input": {
+        "Packaged Sulfuric Acid": 60.0
+      }
+    },
+    "Unpackage Turbofuel": {
+      "output": 20.0,
+      "input": {
+        "Packaged Turbofuel": 20.0
+      }
+    },
+    "Unpackage Water": {
+      "output": 120.0,
+      "input": {
+        "Packaged Water": 120.0
+      }
+    },
+    "Coated Iron Canister": {
+      "output": 60.0,
+      "input": {
+        "Iron Plate": 30.0,
+        "Copper Sheet": 15.0
+      }
+    },
+    "Steel Canister": {
+      "output": 40.0,
+      "input": {
+        "Steel Ingot": 40.0
+      }
+    }
+  },
+  "Empty Fluid Tank": {
+    "Empty Fluid Tank": {
+      "output": 60.0,
+      "input": {
+        "Aluminum Ingot": 60.0
+      }
+    },
+    "Unpackage Ionized Fuel": {
+      "output": 80.0,
+      "input": {
+        "Packaged Ionized Fuel": 40.0
+      }
+    },
+    "Unpackage Nitric Acid": {
+      "output": 20.0,
+      "input": {
+        "Packaged Nitric Acid": 20.0
+      }
+    },
+    "Unpackage Nitrogen Gas": {
+      "output": 240.0,
+      "input": {
+        "Packaged Nitrogen Gas": 60.0
+      }
+    },
+    "Unpackage Rocket Fuel": {
+      "output": 120.0,
+      "input": {
+        "Packaged Rocket Fuel": 60.0
+      }
+    }
+  },
+  "Encased Industrial Beam": {
+    "Encased Industrial Beam": {
+      "output": 6.0,
+      "input": {
+        "Steel Beam": 18.0,
+        "Concrete": 36.0
+      }
+    },
+    "Encased Industrial Pipe": {
+      "output": 4.0,
+      "input": {
+        "Steel Pipe": 24.0,
+        "Concrete": 20.0
+      }
+    }
+  },
+  "Encased Plutonium Cell": {
+    "Encased Plutonium Cell": {
+      "output": 5.0,
+      "input": {
+        "Plutonium Pellet": 10.0,
+        "Concrete": 20.0
+      }
+    },
+    "Instant Plutonium Cell": {
+      "output": 10.0,
+      "input": {
+        "Non-Fissile Uranium": 75.0,
+        "Aluminum Casing": 10.0
+      }
+    }
+  },
+  "Encased Uranium Cell": {
+    "Encased Uranium Cell": {
+      "output": 25.0,
+      "input": {
+        "Uranium": 50.0,
+        "Concrete": 15.0,
+        "Sulfuric Acid": 40.0
+      }
+    },
+    "Infused Uranium Cell": {
+      "output": 20.0,
+      "input": {
+        "Uranium": 25.0,
+        "Silica": 15.0,
+        "Sulfur": 25.0,
+        "Quickwire": 75.0
+      }
+    }
+  },
+  "Fabric": {
+    "Fabric": {
+      "output": 15.0,
+      "input": {
+        "Mycelia": 15.0,
+        "Biomass": 75.0
+      }
+    },
+    "Polyester Fabric": {
+      "output": 30.0,
+      "input": {
+        "Polymer Resin": 30.0,
+        "Water": 30.0
+      }
+    }
+  },
+  "Ficsite Trigon": {
+    "Ficsite Trigon": {
+      "output": 30.0,
+      "input": {
+        "Ficsite Ingot": 10.0
+      }
+    }
+  },
+  "Fuel": {
+    "Fuel": {
+      "output": 40.0,
+      "input": {
+        "Crude Oil": 60.0
+      }
+    },
+    "Residual Fuel": {
+      "output": 40.0,
+      "input": {
+        "Heavy Oil Residue": 60.0
+      }
+    },
+    "Unpackage Fuel": {
+      "output": 60.0,
+      "input": {
+        "Packaged Fuel": 60.0
+      }
+    },
+    "Diluted Fuel": {
+      "output": 100.0,
+      "input": {
+        "Heavy Oil Residue": 50.0,
+        "Water": 100.0
+      }
+    }
+  },
+  "Fused Modular Frame": {
+    "Fused Modular Frame": {
+      "output": 1.5,
+      "input": {
+        "Heavy Modular Frame": 1.5,
+        "Aluminum Casing": 75.0,
+        "Nitrogen Gas": 37.5
+      }
+    },
+    "Heat-Fused Frame": {
+      "output": 3.0,
+      "input": {
+        "Heavy Modular Frame": 3.0,
+        "Aluminum Ingot": 150.0,
+        "Nitric Acid": 24.0,
+        "Fuel": 30.0
+      }
+    }
+  },
+  "Heat Sink": {
+    "Heat Sink": {
+      "output": 7.5,
+      "input": {
+        "Alclad Aluminum Sheet": 37.5,
+        "Copper Sheet": 22.5
+      }
+    },
+    "Heat Exchanger": {
+      "output": 10.0,
+      "input": {
+        "Aluminum Casing": 30.0,
+        "Rubber": 30.0
+      }
+    }
+  },
+  "Heavy Modular Frame": {
+    "Heavy Modular Frame": {
+      "output": 2.0,
+      "input": {
+        "Modular Frame": 10.0,
+        "Steel Pipe": 40.0,
+        "Encased Industrial Beam": 10.0,
+        "Screws": 240.0
+      }
+    },
+    "Heavy Encased Frame": {
+      "output": 2.8125,
+      "input": {
+        "Modular Frame": 7.5,
+        "Encased Industrial Beam": 9.375,
+        "Steel Pipe": 33.75,
+        "Concrete": 20.625
+      }
+    },
+    "Heavy Flexible Frame": {
+      "output": 3.75,
+      "input": {
+        "Modular Frame": 18.75,
+        "Encased Industrial Beam": 11.25,
+        "Rubber": 75.0,
+        "Screws": 390.0
+      }
+    }
+  },
+  "High-Speed Connector": {
+    "High-Speed Connector": {
+      "output": 3.75,
+      "input": {
+        "Quickwire": 210.0,
+        "Cable": 37.5,
+        "Circuit Board": 3.75
+      }
+    },
+    "Silicon High-Speed Connector": {
+      "output": 3.0,
+      "input": {
+        "Quickwire": 90.0,
+        "Silica": 37.5,
+        "Circuit Board": 3.0
+      }
+    }
+  },
+  "Iron Ingot": {
+    "Iron Ingot": {
+      "output": 30.0,
+      "input": {
+        "Iron Ore": 30.0
+      }
+    },
+    "Basic Iron Ingot": {
+      "output": 50.0,
+      "input": {
+        "Iron Ore": 25.0,
+        "Limestone": 40.0
+      }
+    },
+    "Iron Alloy Ingot": {
+      "output": 75.0,
+      "input": {
+        "Iron Ore": 40.0,
+        "Copper Ore": 10.0
+      }
+    },
+    "Leached Iron Ingot": {
+      "output": 100.0,
+      "input": {
+        "Iron Ore": 50.0,
+        "Sulfuric Acid": 10.0
+      }
+    },
+    "Pure Iron Ingot": {
+      "output": 65.0,
+      "input": {
+        "Iron Ore": 35.0,
+        "Water": 20.0
+      }
+    }
+  },
+  "Iron Plate": {
+    "Iron Plate": {
+      "output": 20.0,
+      "input": {
+        "Iron Ingot": 30.0
+      }
+    },
+    "Coated Iron Plate": {
+      "output": 75.0,
+      "input": {
+        "Iron Ingot": 37.5,
+        "Plastic": 7.5
+      }
+    },
+    "Steel Cast Plate": {
+      "output": 45.0,
+      "input": {
+        "Iron Ingot": 15.0,
+        "Steel Ingot": 15.0
+      }
+    }
+  },
+  "Iron Rod": {
+    "Iron Rod": {
+      "output": 15.0,
+      "input": {
+        "Iron Ingot": 15.0
+      }
+    },
+    "Aluminum Rod": {
+      "output": 52.5,
+      "input": {
+        "Aluminum Ingot": 7.5
+      }
+    },
+    "Steel Rod": {
+      "output": 48.0,
+      "input": {
+        "Steel Ingot": 12.0
+      }
+    }
+  },
+  "Liquid Biofuel": {
+    "Liquid Biofuel": {
+      "output": 60.0,
+      "input": {
+        "Solid Biofuel": 90.0,
+        "Water": 45.0
+      }
+    },
+    "Unpackage Liquid Biofuel": {
+      "output": 60.0,
+      "input": {
+        "Packaged Liquid Biofuel": 60.0
+      }
+    }
+  },
+  "Modular Frame": {
+    "Modular Frame": {
+      "output": 2.0,
+      "input": {
+        "Reinforced Iron Plate": 3.0,
+        "Iron Rod": 12.0
+      }
+    },
+    "Bolted Frame": {
+      "output": 5.0,
+      "input": {
+        "Reinforced Iron Plate": 7.5,
+        "Screws": 140.0
+      }
+    },
+    "Steeled Frame": {
+      "output": 3.0,
+      "input": {
+        "Reinforced Iron Plate": 2.0,
+        "Steel Pipe": 10.0
+      }
+    }
+  },
+  "Motor": {
+    "Motor": {
+      "output": 5.0,
+      "input": {
+        "Rotor": 10.0,
+        "Stator": 10.0
+      }
+    },
+    "Electric Motor": {
+      "output": 7.5,
+      "input": {
+        "Electromagnetic Control Rod": 3.75,
+        "Rotor": 7.5
+      }
+    },
+    "Rigor Motor": {
+      "output": 7.5,
+      "input": {
+        "Rotor": 3.75,
+        "Stator": 3.75,
+        "Crystal Oscillator": 1.25
+      }
+    }
+  },
+  "Neural-Quantum Processor": {
+    "Neural-Quantum Processor": {
+      "output": 3.0,
+      "input": {
+        "Time Crystal": 15.0,
+        "Supercomputer": 3.0,
+        "Ficsite Trigon": 45.0,
+        "Excited Photonic Matter": 75.0
+      }
+    }
+  },
+  "Nitric Acid": {
+    "Nitric Acid": {
+      "output": 30.0,
+      "input": {
+        "Nitrogen Gas": 120.0,
+        "Water": 30.0,
+        "Iron Plate": 10.0
+      }
+    },
+    "Unpackage Nitric Acid": {
+      "output": 20.0,
+      "input": {
+        "Packaged Nitric Acid": 20.0
+      }
+    }
+  },
+  "Nitrogen Gas": {
+    "Nitrogen Gas (Bauxite)": {
+      "output": 120.0,
+      "input": {
+        "Reanimated SAM": 10.0,
+        "Bauxite": 100.0
+      }
+    },
+    "Nitrogen Gas (Caterium)": {
+      "output": 120.0,
+      "input": {
+        "Reanimated SAM": 10.0,
+        "Caterium Ore": 120.0
+      }
+    },
+    "Unpackage Nitrogen Gas": {
+      "output": 240.0,
+      "input": {
+        "Packaged Nitrogen Gas": 60.0
+      }
+    }
+  },
+  "Non-Fissile Uranium": {
+    "Non-Fissile Uranium": {
+      "output": 50.0,
+      "input": {
+        "Uranium Waste": 37.5,
+        "Silica": 25.0,
+        "Nitric Acid": 15.0,
+        "Sulfuric Acid": 15.0
+      }
+    },
+    "Fertile Uranium": {
+      "output": 100.0,
+      "input": {
+        "Uranium": 25.0,
+        "Uranium Waste": 25.0,
+        "Nitric Acid": 15.0,
+        "Sulfuric Acid": 25.0
+      }
+    }
+  },
+  "Packaged Alumina Solution": {
+    "Packaged Alumina Solution": {
+      "output": 120.0,
+      "input": {
+        "Alumina Solution": 120.0,
+        "Empty Canister": 120.0
+      }
+    }
+  },
+  "Packaged Fuel": {
+    "Packaged Fuel": {
+      "output": 40.0,
+      "input": {
+        "Fuel": 40.0,
+        "Empty Canister": 40.0
+      }
+    },
+    "Diluted Packaged Fuel": {
+      "output": 60.0,
+      "input": {
+        "Heavy Oil Residue": 30.0,
+        "Packaged Water": 60.0
+      }
+    }
+  },
+  "Packaged Heavy Oil Residue": {
+    "Packaged Heavy Oil Residue": {
+      "output": 30.0,
+      "input": {
+        "Heavy Oil Residue": 30.0,
+        "Empty Canister": 30.0
+      }
+    }
+  },
+  "Packaged Liquid Biofuel": {
+    "Packaged Liquid Biofuel": {
+      "output": 40.0,
+      "input": {
+        "Liquid Biofuel": 40.0,
+        "Empty Canister": 40.0
+      }
+    }
+  },
+  "Packaged Nitric Acid": {
+    "Packaged Nitric Acid": {
+      "output": 30.0,
+      "input": {
+        "Nitric Acid": 30.0,
+        "Empty Fluid Tank": 30.0
+      }
+    }
+  },
+  "Packaged Nitrogen Gas": {
+    "Packaged Nitrogen Gas": {
+      "output": 60.0,
+      "input": {
+        "Nitrogen Gas": 240.0,
+        "Empty Fluid Tank": 60.0
+      }
+    }
+  },
+  "Packaged Oil": {
+    "Packaged Oil": {
+      "output": 30.0,
+      "input": {
+        "Crude Oil": 30.0,
+        "Empty Canister": 30.0
+      }
+    }
+  },
+  "Packaged Sulfuric Acid": {
+    "Packaged Sulfuric Acid": {
+      "output": 40.0,
+      "input": {
+        "Sulfuric Acid": 40.0,
+        "Empty Canister": 40.0
+      }
+    }
+  },
+  "Packaged Turbofuel": {
+    "Packaged Turbofuel": {
+      "output": 20.0,
+      "input": {
+        "Turbofuel": 20.0,
+        "Empty Canister": 20.0
+      }
+    }
+  },
+  "Packaged Water": {
+    "Packaged Water": {
+      "output": 60.0,
+      "input": {
+        "Water": 60.0,
+        "Empty Canister": 60.0
+      }
+    }
+  },
+  "Petroleum Coke": {
+    "Petroleum Coke": {
+      "output": 120.0,
+      "input": {
+        "Heavy Oil Residue": 40.0
+      }
+    }
+  },
+  "Plastic": {
+    "Plastic": {
+      "output": 20.0,
+      "input": {
+        "Crude Oil": 30.0
+      }
+    },
+    "Residual Plastic": {
+      "output": 20.0,
+      "input": {
+        "Polymer Resin": 60.0,
+        "Water": 20.0
+      }
+    },
+    "Recycled Plastic": {
+      "output": 60.0,
+      "input": {
+        "Rubber": 30.0,
+        "Fuel": 30.0
+      }
+    }
+  },
+  "Plutonium Fuel Rod": {
+    "Plutonium Fuel Rod": {
+      "output": 0.25,
+      "input": {
+        "Encased Plutonium Cell": 7.5,
+        "Steel Beam": 4.5,
+        "Electromagnetic Control Rod": 1.5,
+        "Heat Sink": 2.5
+      }
+    },
+    "Plutonium Fuel Unit": {
+      "output": 0.5,
+      "input": {
+        "Encased Plutonium Cell": 10.0,
+        "Pressure Conversion Cube": 0.5
+      }
+    }
+  },
+  "Plutonium Pellet": {
+    "Plutonium Pellet": {
+      "output": 30.0,
+      "input": {
+        "Non-Fissile Uranium": 100.0,
+        "Uranium Waste": 25.0
+      }
+    }
+  },
+  "Plutonium Waste": {
+    "Plutonium Fuel Rod (burning)": {
+      "output": 1.0,
+      "input": {
+        "Plutonium Fuel Rod": 0.1,
+        "Water": 240.0
+      }
+    }
+  },
+  "Polymer Resin": {
+    "Fuel": {
+      "output": 40.0,
+      "input": {
+        "Crude Oil": 60.0
+      }
+    },
+    "Heavy Oil Residue": {
+      "output": 40.0,
+      "input": {
+        "Crude Oil": 30.0
+      }
+    },
+    "Polymer Resin": {
+      "output": 130.0,
+      "input": {
+        "Crude Oil": 60.0
+      }
+    }
+  },
+  "Pressure Conversion Cube": {
+    "Pressure Conversion Cube": {
+      "output": 1.0,
+      "input": {
+        "Fused Modular Frame": 1.0,
+        "Radio Control Unit": 2.0
+      }
+    }
+  },
+  "Quartz Crystal": {
+    "Quartz Crystal": {
+      "output": 22.5,
+      "input": {
+        "Raw Quartz": 37.5
+      }
+    },
+    "Fused Quartz Crystal": {
+      "output": 54.0,
+      "input": {
+        "Raw Quartz": 75.0,
+        "Coal": 36.0
+      }
+    },
+    "Pure Quartz Crystal": {
+      "output": 52.5,
+      "input": {
+        "Raw Quartz": 67.5,
+        "Water": 37.5
+      }
+    },
+    "Quartz Purification": {
+      "output": 75.0,
+      "input": {
+        "Raw Quartz": 120.0,
+        "Nitric Acid": 10.0
+      }
+    }
+  },
+  "Quickwire": {
+    "Quickwire": {
+      "output": 60.0,
+      "input": {
+        "Caterium Ingot": 12.0
+      }
+    },
+    "Fused Quickwire": {
+      "output": 90.0,
+      "input": {
+        "Caterium Ingot": 7.5,
+        "Copper Ingot": 37.5
+      }
+    }
+  },
+  "Radio Control Unit": {
+    "Radio Control Unit": {
+      "output": 2.5,
+      "input": {
+        "Aluminum Casing": 40.0,
+        "Crystal Oscillator": 1.25,
+        "Computer": 2.5
+      }
+    },
+    "Radio Connection Unit": {
+      "output": 3.75,
+      "input": {
+        "Heat Sink": 15.0,
+        "High-Speed Connector": 7.5,
+        "Quartz Crystal": 45.0
+      }
+    },
+    "Radio Control System": {
+      "output": 4.5,
+      "input": {
+        "Crystal Oscillator": 1.5,
+        "Circuit Board": 15.0,
+        "Aluminum Casing": 90.0,
+        "Rubber": 45.0
+      }
+    }
+  },
+  "Reinforced Iron Plate": {
+    "Reinforced Iron Plate": {
+      "output": 5.0,
+      "input": {
+        "Iron Plate": 30.0,
+        "Screws": 60.0
+      }
+    },
+    "Adhered Iron Plate": {
+      "output": 3.75,
+      "input": {
+        "Iron Plate": 11.25,
+        "Rubber": 3.75
+      }
+    },
+    "Bolted Iron Plate": {
+      "output": 15.0,
+      "input": {
+        "Iron Plate": 90.0,
+        "Screws": 250.0
+      }
+    },
+    "Stitched Iron Plate": {
+      "output": 5.625,
+      "input": {
+        "Iron Plate": 18.75,
+        "Wire": 37.5
+      }
+    }
+  },
+  "Rotor": {
+    "Rotor": {
+      "output": 4.0,
+      "input": {
+        "Iron Rod": 20.0,
+        "Screws": 100.0
+      }
+    },
+    "Copper Rotor": {
+      "output": 11.25,
+      "input": {
+        "Copper Sheet": 22.5,
+        "Screws": 195.0
+      }
+    },
+    "Steel Rotor": {
+      "output": 5.0,
+      "input": {
+        "Steel Pipe": 10.0,
+        "Wire": 30.0
+      }
+    }
+  },
+  "Rubber": {
+    "Residual Rubber": {
+      "output": 20.0,
+      "input": {
+        "Polymer Resin": 40.0,
+        "Water": 40.0
+      }
+    },
+    "Rubber": {
+      "output": 20.0,
+      "input": {
+        "Crude Oil": 30.0
+      }
+    },
+    "Recycled Rubber": {
+      "output": 60.0,
+      "input": {
+        "Plastic": 30.0,
+        "Fuel": 30.0
+      }
+    }
+  },
+  "SAM Fluctuator": {
+    "SAM Fluctuator": {
+      "output": 10.0,
+      "input": {
+        "Reanimated SAM": 60.0,
+        "Wire": 50.0,
+        "Steel Pipe": 30.0
+      }
+    }
+  },
+  "Screws": {
+    "Screws": {
+      "output": 40.0,
+      "input": {
+        "Iron Rod": 10.0
+      }
+    },
+    "Cast Screws": {
+      "output": 50.0,
+      "input": {
+        "Iron Ingot": 12.5
+      }
+    },
+    "Steel Screws": {
+      "output": 260.0,
+      "input": {
+        "Steel Beam": 5.0
+      }
+    }
+  },
+  "Silica": {
+    "Alumina Solution": {
+      "output": 120.0,
+      "input": {
+        "Bauxite": 120.0,
+        "Water": 180.0
+      }
+    },
+    "Silica": {
+      "output": 37.5,
+      "input": {
+        "Raw Quartz": 22.5
+      }
+    },
+    "Cheap Silica": {
+      "output": 52.5,
+      "input": {
+        "Raw Quartz": 22.5,
+        "Limestone": 37.5
+      }
+    },
+    "Distilled Silica": {
+      "output": 270.0,
+      "input": {
+        "Dissolved Silica": 120.0,
+        "Limestone": 50.0,
+        "Water": 100.0
+      }
+    }
+  },
+  "Stator": {
+    "Stator": {
+      "output": 5.0,
+      "input": {
+        "Steel Pipe": 15.0,
+        "Wire": 40.0
+      }
+    },
+    "Quickwire Stator": {
+      "output": 8.0,
+      "input": {
+        "Steel Pipe": 16.0,
+        "Quickwire": 60.0
+      }
+    }
+  },
+  "Steel Beam": {
+    "Steel Beam": {
+      "output": 15.0,
+      "input": {
+        "Steel Ingot": 60.0
+      }
+    },
+    "Aluminum Beam": {
+      "output": 22.5,
+      "input": {
+        "Aluminum Ingot": 22.5
+      }
+    },
+    "Molded Beam": {
+      "output": 45.0,
+      "input": {
+        "Steel Ingot": 120.0,
+        "Concrete": 80.0
+      }
+    }
+  },
+  "Steel Ingot": {
+    "Steel Ingot": {
+      "output": 45.0,
+      "input": {
+        "Iron Ore": 45.0,
+        "Coal": 45.0
+      }
+    },
+    "Coke Steel Ingot": {
+      "output": 100.0,
+      "input": {
+        "Iron Ore": 75.0,
+        "Petroleum Coke": 75.0
+      }
+    },
+    "Compacted Steel Ingot": {
+      "output": 10.0,
+      "input": {
+        "Iron Ore": 5.0,
+        "Compacted Coal": 2.5
+      }
+    },
+    "Solid Steel Ingot": {
+      "output": 60.0,
+      "input": {
+        "Iron Ingot": 40.0,
+        "Coal": 40.0
+      }
+    }
+  },
+  "Steel Pipe": {
+    "Steel Pipe": {
+      "output": 20.0,
+      "input": {
+        "Steel Ingot": 30.0
+      }
+    },
+    "Iron Pipe": {
+      "output": 25.0,
+      "input": {
+        "Iron Ingot": 100.0
+      }
+    },
+    "Molded Steel Pipe": {
+      "output": 50.0,
+      "input": {
+        "Steel Ingot": 50.0,
+        "Concrete": 30.0
+      }
+    }
+  },
+  "Supercomputer": {
+    "Supercomputer": {
+      "output": 1.875,
+      "input": {
+        "Computer": 7.5,
+        "AI Limiter": 3.75,
+        "High-Speed Connector": 5.625,
+        "Plastic": 52.5
+      }
+    },
+    "OC Supercomputer": {
+      "output": 3.0,
+      "input": {
+        "Radio Control Unit": 6.0,
+        "Cooling System": 6.0
+      }
+    },
+    "Super-State Computer": {
+      "output": 2.4,
+      "input": {
+        "Computer": 7.2,
+        "Electromagnetic Control Rod": 2.4,
+        "Battery": 24.0,
+        "Wire": 60.0
+      }
+    }
+  },
+  "Superposition Oscillator": {
+    "Superposition Oscillator": {
+      "output": 5.0,
+      "input": {
+        "Dark Matter Crystal": 30.0,
+        "Crystal Oscillator": 5.0,
+        "Alclad Aluminum Sheet": 45.0,
+        "Excited Photonic Matter": 125.0
+      }
+    }
+  },
+  "Time Crystal": {
+    "Time Crystal": {
+      "output": 6.0,
+      "input": {
+        "Diamonds": 12.0
+      }
+    }
+  },
+  "Turbo Motor": {
+    "Turbo Motor": {
+      "output": 1.875,
+      "input": {
+        "Cooling System": 7.5,
+        "Radio Control Unit": 3.75,
+        "Motor": 7.5,
+        "Rubber": 45.0
+      }
+    },
+    "Turbo Electric Motor": {
+      "output": 2.8125,
+      "input": {
+        "Motor": 6.5625,
+        "Radio Control Unit": 8.4375,
+        "Electromagnetic Control Rod": 4.6875,
+        "Rotor": 6.5625
+      }
+    },
+    "Turbo Pressure Motor": {
+      "output": 3.75,
+      "input": {
+        "Motor": 7.5,
+        "Pressure Conversion Cube": 1.875,
+        "Packaged Nitrogen Gas": 45.0,
+        "Stator": 15.0
+      }
+    }
+  },
+  "Turbofuel": {
+    "Unpackage Turbofuel": {
+      "output": 20.0,
+      "input": {
+        "Packaged Turbofuel": 20.0
+      }
+    },
+    "Turbo Blend Fuel": {
+      "output": 45.0,
+      "input": {
+        "Fuel": 15.0,
+        "Heavy Oil Residue": 30.0,
+        "Sulfur": 22.5,
+        "Petroleum Coke": 22.5
+      }
+    },
+    "Turbo Heavy Fuel": {
+      "output": 30.0,
+      "input": {
+        "Heavy Oil Residue": 37.5,
+        "Compacted Coal": 30.0
+      }
+    },
+    "Turbofuel": {
+      "output": 18.75,
+      "input": {
+        "Fuel": 22.5,
+        "Compacted Coal": 15.0
+      }
+    }
+  },
+  "Uranium Fuel Rod": {
+    "Uranium Fuel Rod": {
+      "output": 0.4,
+      "input": {
+        "Encased Uranium Cell": 20.0,
+        "Encased Industrial Beam": 1.2,
+        "Electromagnetic Control Rod": 2.0
+      }
+    },
+    "Uranium Fuel Unit": {
+      "output": 0.6,
+      "input": {
+        "Encased Uranium Cell": 20.0,
+        "Electromagnetic Control Rod": 2.0,
+        "Crystal Oscillator": 0.6,
+        "Rotor": 2.0
+      }
+    }
+  },
+  "Uranium Waste": {
+    "Uranium Fuel Rod (burning)": {
+      "output": 10.0,
+      "input": {
+        "Uranium Fuel Rod": 0.2,
+        "Water": 240.0
+      }
+    }
+  },
+  "Wire": {
+    "Wire": {
+      "output": 30.0,
+      "input": {
+        "Copper Ingot": 15.0
+      }
+    },
+    "Caterium Wire": {
+      "output": 120.0,
+      "input": {
+        "Caterium Ingot": 15.0
+      }
+    },
+    "Fused Wire": {
+      "output": 90.0,
+      "input": {
+        "Copper Ingot": 12.0,
+        "Caterium Ingot": 3.0
+      }
+    },
+    "Iron Wire": {
+      "output": 22.5,
+      "input": {
+        "Iron Ingot": 12.5
+      }
+    }
+  }
+}

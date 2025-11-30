@@ -2,7 +2,8 @@
   "configurations": [
     {
       "name": "Linux",
-      "configurationProvider": "ms-vscode.cmake-tools"
+      "configurationProvider": "ms-vscode.cmake-tools",
+      "compileCommands": "build/compile_commands.json"
     }
   ],
   "version": 4

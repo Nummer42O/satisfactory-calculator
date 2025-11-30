@@ -5,11 +5,33 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "Launch",
+      "name": "Get Resources",
+      "type": "debugpy",
+      "request": "launch",
+
+      "program": "${workspaceFolder}/resources/get-resources.py",
+      "args": [],
+
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "CLI",
       "type": "cppdbg",
       "request": "launch",
+
       "preLaunchTask": "Build",
-      "program": "${command:cmake.launchTargetPath}",
+
+      "program": "${workspaceFolder}/build/main-cli",
+      "cwd": "${workspaceRoot}"
+    },
+    {
+      "name": "GUI",
+      "type": "cppdbg",
+      "request": "launch",
+
+      "preLaunchTask": "Build",
+
+      "program": "${workspaceFolder}/build/main-gui",
       "cwd": "${workspaceRoot}"
     }
   ]
